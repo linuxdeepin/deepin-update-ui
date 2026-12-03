@@ -85,7 +85,7 @@
     </message>
     <message>
         <source>Severity: </source>
-        <translation type="unfinished"/>
+        <translation>Rëndësi:</translation>
     </message>
     <message>
         <source>Description: </source>
@@ -124,7 +124,7 @@
     </message>
     <message>
         <source>Severity: </source>
-        <translation type="unfinished"/>
+        <translation>Rëndësi:</translation>
     </message>
     <message>
         <source>Description: </source>
@@ -573,7 +573,7 @@
     </message>
     <message>
         <source>Update Delivery Optimization service exception</source>
-        <translation type="unfinished"/>
+        <translation>Përjashtim shërbimi Optimizimesh Dhënieje Përditësimesh</translation>
     </message>
     <message>
         <source>Try again</source>
@@ -593,7 +593,7 @@
     </message>
     <message>
         <source>Untested</source>
-        <translation type="unfinished"/>
+        <translation>E patestuar</translation>
     </message>
     <message>
         <source>Testing...</source>
