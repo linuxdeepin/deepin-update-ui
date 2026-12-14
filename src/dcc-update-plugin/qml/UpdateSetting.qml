@@ -318,7 +318,8 @@ DccObject {
 
         onParentItemChanged: {
             if (parentItem) {
-                parentItem.leftPadding = 10
+                parentItem.topInset = 12
+                parentItem.leftPadding = 14
             }
         }
     }
