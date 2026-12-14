@@ -100,6 +100,7 @@ D.DialogWindow {
                 contentItem: RowLayout {
                     Layout.margins: 0
                     Layout.fillWidth: true
+                    spacing: 10
                     D.DciIcon {
                         theme: logItem.D.ColorSelector.controlTheme
                         fallbackToQIcon: false
@@ -113,7 +114,7 @@ D.DialogWindow {
                             }
                         }
                         Layout.alignment: Qt.AlignLeft | Qt.AlignTop
-                        Layout.leftMargin: 11 + 70
+                        Layout.leftMargin: 20 + 70
                         Layout.topMargin: 16
                         sourceSize: Qt.size(DS.Style.itemDelegate.checkIndicatorIconSize, DS.Style.itemDelegate.checkIndicatorIconSize)
                     }
@@ -306,6 +307,8 @@ D.DialogWindow {
                             }
                         }
                     }
+                    // 吸收 RowLayout 的多余宽度，避免布局把余量摊进图标与文字的间距
+                    Item { Layout.fillWidth: true }
                 }
             }
         }
