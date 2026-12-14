@@ -331,6 +331,9 @@ DccObject {
         page: DccGroupView {
             visible: advancedSetting.showDetails
             spacing: 0
+            // 子项本身都是 DccGroupView 分组；关闭外层分组模式，
+            // 避免外层为每个子分组重复绘制一层背景（背景套背景）
+            isGroup: false
         }
         Connections {
             target: DccApp
