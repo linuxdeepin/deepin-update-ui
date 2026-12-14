@@ -74,6 +74,12 @@ D.DialogWindow {
             cacheBuffer: 1000
             ScrollBar.vertical: D.ScrollBar { Accessible.id: "UpdateHistoryDialog_ScrollBar" }
 
+            // 滚动到底时，最后一项背景与弹窗底部保留 16px 间距
+            footer: Item {
+                width: 1
+                height: 16
+            }
+
             model: dccData.model().historyModel
             visible: model.rowCount() > 0
 
