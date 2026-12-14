@@ -120,7 +120,9 @@ D.DialogWindow {
 
                     ColumnLayout {
                         Layout.topMargin: 16
-                        Layout.bottomMargin: 16
+                        // 安装时间是最后可见内容时，t8 行框留白约 7px，5px 对应视觉 12px；
+                        // 展开详情时最后子项是详情列表，保留原 16px 底部间距
+                        Layout.bottomMargin: detailLoader.Layout.preferredHeight > 0 ? 16 : 5
                         Layout.maximumWidth: 498
                         // 类型
                         Label {
