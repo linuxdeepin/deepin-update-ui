@@ -3,7 +3,7 @@
     <name>BackgroundWidget</name>
     <message>
         <source>Rolling back the system, please wait...</source>
-        <translation type="unfinished"/>
+        <translation>Sistema pervyniojama atgal, palaukite...</translation>
     </message>
 </context>
 <context>
