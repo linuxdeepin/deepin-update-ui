@@ -34,7 +34,7 @@
     </message>
     <message>
         <source>Are you sure you want to roll back to %1 backed up on %2?</source>
-        <translation type="unfinished"/>
+        <translation>Möchten Sie wirklich zu %1 zurück, das auf %2 gesichert wurde?</translation>
     </message>
     <message>
         <source>Cancel and Reboot</source>

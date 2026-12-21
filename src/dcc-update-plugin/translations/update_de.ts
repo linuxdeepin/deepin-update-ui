@@ -636,11 +636,11 @@
     </message>
     <message>
         <source>Update</source>
-        <translation type="unfinished"/>
+        <translation>Aktualisieren</translation>
     </message>
     <message>
         <source>Please plug in and then install updates.</source>
-        <translation type="unfinished"/>
+        <translation>Bitte ans Stromnetz anschließen un dann Aktualisierungen installieren</translation>
     </message>
 </context>
 </TS>
