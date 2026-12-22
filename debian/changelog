@@ -1,3 +1,13 @@
+deepin-update-ui (6.2.4) unstable; urgency=medium
+
+  * fix: adjust update history icon and text gap
+  * fix: remove extra background in advanced settings
+  * fix: keep update history list bottom gap
+  * fix: tighten update history install date gap
+  * fix: align advanced settings title with control center
+
+ -- Fangxun Zhao <zhaofangxun@uniontech.com>  Tue, 22 Dec 2026 19:31:31 +0800
+
 deepin-update-ui (6.2.3) unstable; urgency=medium
 
   * Release 6.2.3
