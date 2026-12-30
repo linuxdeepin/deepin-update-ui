@@ -104,11 +104,11 @@
     <name>UpdateList</name>
     <message>
         <source>Release time:</source>
-        <translation>Data wydania:</translation>
+        <translation>Data wydania: </translation>
     </message>
     <message>
         <source>Version:</source>
-        <translation>Wersja:</translation>
+        <translation>Wersja: </translation>
     </message>
     <message>
         <source>View More</source>
