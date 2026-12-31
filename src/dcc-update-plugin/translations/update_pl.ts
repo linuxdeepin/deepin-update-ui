@@ -493,7 +493,7 @@
     </message>
     <message>
         <source>Delivery Optimization-Limit Speed</source>
-        <translation>Ograniczenie pobierania współdzielenia pobierania</translation>
+        <translation>Limit prędkości współdzielenia pobierania</translation>
     </message>
     <message>
         <source>Delivery Optimization-Upload throttling</source>
@@ -573,7 +573,7 @@
     </message>
     <message>
         <source>Update Delivery Optimization service exception</source>
-        <translation>Zaktualizuj usługę współdzielenia pobierania</translation>
+        <translation>Wystąpił błąd aktualizacji usługi współdzielenia</translation>
     </message>
     <message>
         <source>Try again</source>
