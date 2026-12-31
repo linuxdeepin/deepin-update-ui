@@ -104,11 +104,11 @@
     <name>UpdateList</name>
     <message>
         <source>Release time:</source>
-        <translation>Data wydania:</translation>
+        <translation>Data wydania: </translation>
     </message>
     <message>
         <source>Version:</source>
-        <translation>Wersja:</translation>
+        <translation>Wersja: </translation>
     </message>
     <message>
         <source>View More</source>
@@ -493,7 +493,7 @@
     </message>
     <message>
         <source>Delivery Optimization-Limit Speed</source>
-        <translation>Ograniczenie pobierania współdzielenia pobierania</translation>
+        <translation>Limit prędkości współdzielenia pobierania</translation>
     </message>
     <message>
         <source>Delivery Optimization-Upload throttling</source>
@@ -513,7 +513,7 @@
     </message>
     <message>
         <source>Enabling &quot;Auto Download Updates&quot; will automatically download updates when connected to the internet</source>
-        <translation>Włączenie &quot;Automatyczne pobieranie aktualizacji&quot; automatycznie zainstaluje aktualizacje po wykryciu połączenia z Internetem</translation>
+        <translation>Włączenie &quot;Automatyczne pobieranie aktualizacji&quot; automatycznie pobierze aktualizacje po wykryciu połączenia z Internetem</translation>
     </message>
     <message>
         <source>Download when Inactive</source>
@@ -553,7 +553,7 @@
     </message>
     <message>
         <source>Click here to complete the application</source>
-        <translation>Kliknij tutaj, aby zakończyć aplikacje</translation>
+        <translation>Kliknij tutaj, aby dokończyć wypełnianie zgłoszenia</translation>
     </message>
     <message>
         <source>Expand</source>
@@ -573,7 +573,7 @@
     </message>
     <message>
         <source>Update Delivery Optimization service exception</source>
-        <translation>Zaktualizuj usługę współdzielenia pobierania</translation>
+        <translation>Wystąpił błąd aktualizacji usługi współdzielenia</translation>
     </message>
     <message>
         <source>Try again</source>
