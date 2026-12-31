@@ -513,7 +513,7 @@
     </message>
     <message>
         <source>Enabling &quot;Auto Download Updates&quot; will automatically download updates when connected to the internet</source>
-        <translation>Włączenie &quot;Automatyczne pobieranie aktualizacji&quot; automatycznie zainstaluje aktualizacje po wykryciu połączenia z Internetem</translation>
+        <translation>Włączenie &quot;Automatyczne pobieranie aktualizacji&quot; automatycznie pobierze aktualizacje po wykryciu połączenia z Internetem</translation>
     </message>
     <message>
         <source>Download when Inactive</source>
@@ -553,7 +553,7 @@
     </message>
     <message>
         <source>Click here to complete the application</source>
-        <translation>Kliknij tutaj, aby zakończyć aplikacje</translation>
+        <translation>Kliknij tutaj, aby dokończyć wypełnianie zgłoszenia</translation>
     </message>
     <message>
         <source>Expand</source>
